@@ -95,7 +95,6 @@ An everchanging list of Ultima Online freeshards: free, player-run servers that 
 | [Raven Moon](https://uoravenmoon.wixsite.com/website)                                | :gb:                   |
 | [Rebirth](https://rebirthuo.com/)                                                    | :gb:                   |
 | [Regisfall](https://regisfalluo.com/WP/)                                             | :gb:                   |
-| [Requiem](https://islesofaeolia.com/wikiRequiem/doku.php)                            | :gb:                   |
 | [Reverence](https://www.uoreverence.com)                                             | :gb:                   |
 | [Saga's UO](https://uoaddicts.com/servers/uo-sagas)                                  | :gb:                   |
 | [Sosaria Online](https://sosariaonline.com/)                                         | :gb:                   |
