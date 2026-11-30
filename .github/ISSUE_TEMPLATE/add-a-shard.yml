@@ -39,6 +39,7 @@ body:
         - Czech
         - Latvian
         - Chinese
+        - Korean
         - Other
     validations:
       required: true

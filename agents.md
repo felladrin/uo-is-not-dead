@@ -20,7 +20,7 @@ Follow `docs/update-shard-list.md`. The directory sites to scrape are exactly th
 - One row per shard: `| [Name](final-url) | :flag: |`. Link the final redirect destination.
 - Sort: name lowercased with spaces and punctuation removed, ordered by UTF-8 bytes (`LC_ALL=C`); non-Latin names land last. The sort check below is the definition of this order.
 - Pad cells to display columns (CJK characters count 2) so every pipe aligns. The padded cell is the whole `[Name](url)` link; the flag column is sized by the header cell. Widen the column only when a new row needs it, never shrink it, and keep the header row plain text.
-- Flags: en `:gb:`, de `:de:`, es `:es:`, fr `:fr:`, it `:it:`, pl `:poland:`, pt `:brazil:`, ru `:ru:`, tr `:tr:`, cs `:czech_republic:`, lv `:latvia:`, zh `:taiwan:`. A shard with several languages gets several flags; ambiguous means `:gb:`.
+- Flags: en `:gb:`, de `:de:`, es `:es:`, fr `:fr:`, it `:it:`, pl `:poland:`, pt `:brazil:`, ru `:ru:`, tr `:tr:`, cs `:czech_republic:`, lv `:latvia:`, zh `:taiwan:`, ko `:kr:`. A shard with several languages gets several flags; ambiguous means `:gb:`.
 
 ## Verification
 

@@ -61,6 +61,7 @@ An everchanging list of Ultima Online freeshards: free, player-run servers that 
 | [Les Ariaristes](https://www.lesariaristes.fr)                                       | :fr:                   |
 | [Living World](https://livingworld.edgebuildlabs.tech/)                              | :gb: :brazil: :es:     |
 | [Lost City](https://www.lostcityshard.com/)                                          | :gb:                   |
+| [Margo](https://margo.25942594.xyz/en/)                                              | :kr: :gb:              |
 | [Metropolis](http://www.metropolisshard.com/)                                        | :gb:                   |
 | [Middle Earth](https://middle-earth.ru/)                                             | :ru:                   |
 | [MidkemiaUO](https://www.midkemiauo.com/cs/)                                         | :gb:                   |
