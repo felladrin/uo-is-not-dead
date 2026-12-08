@@ -28,12 +28,12 @@ An everchanging list of Ultima Online freeshards: free, player-run servers that 
 | [Dark Forest](http://darkforestfreeshard.weebly.com/)                                | :gb:                   |
 | [Dark Paradise](https://www.darkparadise.eu/)                                        | :czech_republic:       |
 | [Dawn of Ages: Reborn](https://dawn-of-ages-reborn.webadorsite.com/)                 | :gb:                   |
+| [Days of Britannia](https://dobshard.com/en/)                                        | :brazil: :gb:          |
 | [Demons And Wizards](https://www.demonsandwizards.net/)                              | :it:                   |
 | [Dragon World](http://www.drw.ru/en/)                                                | :gb: :ru:              |
 | [Dream World](https://ultima.od.ua/)                                                 | :gb: :ru:              |
 | [Elesmera](https://elesmera.com/)                                                    | :de:                   |
 | [Endor Revived](https://www.endor-revived.com/cs/)                                   | :gb:                   |
-| [ENDOT UO](https://endotuo.com/)                                                     | :tr:                   |
 | [EvoRealmUO](https://www.evorealmuo.com/)                                            | :gb:                   |
 | [Excelsior](http://www.uoex.net/)                                                    | :gb:                   |
 | [Faerun's Legends](https://www.faerunslegends.net)                                   | :it:                   |
@@ -150,7 +150,7 @@ An everchanging list of Ultima Online freeshards: free, player-run servers that 
 | [UO Reckoning](https://uoreckoning.com/)                                             | :gb:                   |
 | [UORemedy](https://uoremedy.com/)                                                    | :ru:                   |
 | [UO:Renaissance](https://www.uorenn.com/wiki/index.php/Main_Page)                    | :gb:                   |
-| [UO Resurgence](http://www.uoresurgence.com/)                                        | :gb:                   |
+| [UO Resurgence](http://www.uoresurgence.com/UORwebsite/)                             | :gb:                   |
 | [UO Revealed](http://uorevealed.com/)                                                | :gb:                   |
 | [UO Roleplay](https://www.uoroleplay.com/)                                           | :gb:                   |
 | [UORPG](https://uorpg.net/en/news)                                                   | :gb: :ru:              |
