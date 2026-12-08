@@ -29,6 +29,7 @@ An everchanging list of Ultima Online freeshards: free, player-run servers that 
 | [Dark Forest](http://darkforestfreeshard.weebly.com/)                                | :gb:                   |
 | [Dark Paradise](https://www.darkparadise.eu/)                                        | :czech_republic:       |
 | [Dawn of Ages: Reborn](https://dawn-of-ages-reborn.webadorsite.com/)                 | :gb:                   |
+| [Days of Britannia](https://dobshard.com/en/)                                        | :brazil: :gb:          |
 | [Demons And Wizards](https://www.demonsandwizards.net/)                              | :it:                   |
 | [Dragon World](http://www.drw.ru/en/)                                                | :gb: :ru:              |
 | [Dream World](https://ultima.od.ua/)                                                 | :gb: :ru:              |
