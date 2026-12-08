@@ -5,7 +5,6 @@ An everchanging list of Ultima Online freeshards: free, player-run servers that 
 | Shard Name                                                                           | :globe_with_meridians: |
 | ------------------------------------------------------------------------------------ | ---------------------- |
 | [Age of Britannia](https://ageofbritannia.wordpress.com/)                            | :gb:                   |
-| [Age of Sosaria](https://ageofsosaria.com)                                           | :gb:                   |
 | [Akara Essex](https://akaraessex.blogspot.com/)                                      | :gb:                   |
 | [Alasiya](http://uo.alasiya.net/)                                                    | :gb:                   |
 | [Alathair](https://alathair.de/html/)                                                | :de:                   |
