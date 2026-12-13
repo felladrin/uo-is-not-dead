@@ -13,7 +13,6 @@ An everchanging list of Ultima Online freeshards: free, player-run servers that 
 | [Angel Island](https://game-master.net/)                                             | :gb:                   |
 | [Ankh's Legacy](https://ankhslegacyuo.com/)                                          | :gb:                   |
 | [Arth](https://arthfreeserver.com/)                                                  | :gb:                   |
-| [Ashen Dawn](https://ashendawn.org/)                                                 | :gb:                   |
 | [ATLANTiS](https://atlantisuo.com)                                                   | :tr:                   |
 | [Auroria Shard](https://auroriashard.com.br/)                                        | :brazil:               |
 | [Banes World](https://banes.world)                                                   | :gb:                   |
@@ -171,7 +170,6 @@ An everchanging list of Ultima Online freeshards: free, player-run servers that 
 | [White Tiger](https://white-tiger.rpg-board.net/)                                    | :gb:                   |
 | [Wolvesbane](http://wolvesbaneuo.com/)                                               | :gb:                   |
 | [World of Dread](https://www.worldofdread.com/)                                      | :es:                   |
-| [World of UO](https://www.worldofuo.com)                                             | :tr:                   |
 | [Zulu Hotel Italia](https://www.zhi.it/portalnew/)                                   | :it:                   |
 | [ZuluHotel UA](https://zuluhotel.net.ua)                                             | :ru:                   |
 | [光光創世紀 Online](https://uo-tw.vercel.app)                                        | :taiwan:               |
