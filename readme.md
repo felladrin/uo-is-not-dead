@@ -67,7 +67,7 @@ An everchanging list of Ultima Online freeshards: free, player-run servers that 
 | [Mysterious Age Shard](https://mysteriousage.com.br/)                                | :brazil:               |
 | [Mysterious World](http://www.mw-shard.pl/)                                          | :poland:               |
 | [Mystic](https://mystic.com.br/)                                                     | :brazil:               |
-| [Mystical Unicorn](https://mu2ndcoming.wixsite.com/mysticalunicorn)                  | :gb:                   |
+| [Mystical Unicorn](https://uo.kindredgp.com/)                                        | :gb:                   |
 | [Nebula](https://nebula.web.tr/)                                                     | :tr:                   |
 | [Nelderim Aderthand](https://nelderim.pl/)                                           | :poland:               |
 | [New Chance](https://newchance.forumactif.com/)                                      | :fr:                   |
