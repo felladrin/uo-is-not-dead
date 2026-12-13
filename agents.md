@@ -39,7 +39,7 @@ python3 -c "import unicodedata;print({sum(2 if unicodedata.east_asian_width(c) i
 
 # Duplicate domains: review each hit. Two shards on one site are legal
 # (uogamers.com, uorealms.com), a re-added shard is not
-sed -n 's/^| \[[^]]*\](https\?:\/\/\([^/)]*\).*/\1/p' readme.md \
+sed -En 's/^[|] \[[^]]*\]\(https?:\/\/([^/)]*).*/\1/p' readme.md \
   | tr 'A-Z' 'a-z' | sed 's/^www\.//' | sort | uniq -d
 
 # Spot-check new URLs with GET, not HEAD: some shards answer 403 to HEAD
