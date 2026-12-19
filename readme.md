@@ -64,7 +64,7 @@ An everchanging list of Ultima Online freeshards: free, player-run servers that 
 | [Middle Earth](https://middle-earth.ru/)                                             | :ru:                   |
 | [MidkemiaUO](https://www.midkemiauo.com/cs/)                                         | :gb:                   |
 | [Mysterious Age Shard](https://mysteriousage.com.br/)                                | :brazil:               |
-| [Mysterious World](http://www.mw-shard.pl/)                                          | :poland:               |
+| [Mysterious World](http://mw-shard.pl/)                                              | :poland:               |
 | [Mystic](https://mystic.com.br/)                                                     | :brazil:               |
 | [Mystical Unicorn](https://uo.kindredgp.com/)                                        | :gb:                   |
 | [Nebula](https://nebula.web.tr/)                                                     | :tr:                   |
