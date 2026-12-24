@@ -31,6 +31,7 @@ An everchanging list of Ultima Online freeshards: free, player-run servers that 
 | [Demons And Wizards](https://www.demonsandwizards.net/)                              | :it:                   |
 | [Dragon World](http://www.drw.ru/en/)                                                | :gb: :ru:              |
 | [Dream World](https://ultima.od.ua/)                                                 | :gb: :ru:              |
+| [Due Lune](https://sennaqb.github.io/due-lune/)                                      | :gb:                   |
 | [Elesmera](https://elesmera.com/)                                                    | :de:                   |
 | [Endor Revived](https://www.endor-revived.com/cs/)                                   | :gb:                   |
 | [EvoRealmUO](https://www.evorealmuo.com/)                                            | :gb:                   |
